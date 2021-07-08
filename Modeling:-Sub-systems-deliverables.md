@@ -1,6 +1,6 @@
 ## Sub-Systems:
 ## 1] Subsystem 1 - Crushing Unit
-## 2] Subsystem 2 - Storage & Alerting Unit
+## 2] Subsystem 2 - Dispensing & Alerting Unit
 
 ## Interaction of Subsystems:
 There are interactions between subsystems 1 & 2 in this model for their efficient working.
