@@ -26,7 +26,20 @@ There are interactions between subsystems 1 & 2 in this model for their efficien
 ## Flowchart:
 ![](https://lh3.googleusercontent.com/iBZB1rK9wlPZlv4hrZm6RAy8nfhS8xMPE4kymTKIHb46nfxzxJK_802U7Q_ZHrpTnBL8S-s=s800)
 
-## Sub-System 2: Dispensing unit.
+## Bill of Materials: 
+
+|Sl.no|Material|Amount|
+|-----|--------|------|
+|1|DC motor|450|
+|2|Crank wheel and shaft|350|
+|3|Piston|150|
+|4|Aluminium, nylon rods|150|
+|5|Acrylic sheets|100|
+|6|Nuts, screws|200|
+||Total|1400|
+
+
+## Sub-System 2: Dispensing and Alerting unit.
 
 ## 3D Model:
 ![WhatsApp Image 2021-06-24 at 4 52 37 PM](https://user-images.githubusercontent.com/83650792/123255041-029bfb00-d50d-11eb-977f-718d00cefb7b.jpeg)
@@ -36,3 +49,12 @@ There are interactions between subsystems 1 & 2 in this model for their efficien
 
 ## Flowchart:
 ![](https://lh3.googleusercontent.com/9dL2dcT0yKdbHLYP2GHXHo-ikrUzrFBo0BfVDScc4HDLk-0XOQzkbaZmBOxsRd4a9ntH4A=s400)
+
+## Bill of Materials: 
+
+|Sl.no|Material|Amount|
+|-----|--------|------|
+|1|Arduino uno|800|
+|2|Foam sheets|450|
+|3|Ultrasonic sensor|60|
+||Total|1310|
